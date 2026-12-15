@@ -30,7 +30,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir _site
-          cp index.html 404.html CNAME .nojekyll _site/
+          cp index.html about.html projects.html publications.html experience.html 404.html CNAME .nojekyll _site/
           cp -R css img js resources _site/
           find _site -name 'Thumbs.db' -delete
 

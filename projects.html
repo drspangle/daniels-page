@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141a21">
+  <title>Projects | Daniel Smullen</title>
+  <meta name="description" content="Projects by Daniel Smullen in privacy infrastructure, technical standards, applied AI, data governance, and usable privacy.">
+  <link rel="canonical" href="https://www.daniel-smullen.com/projects.html">
+  <meta property="og:title" content="Projects | Daniel Smullen">
+  <meta property="og:description" content="Projects by Daniel Smullen in privacy infrastructure, technical standards, applied AI, data governance, and usable privacy.">
+  <meta property="og:url" content="https://www.daniel-smullen.com/projects.html">
+  <link rel="icon" type="image/png" sizes="128x128" href="resources/monogram.png?v=gear">
+  <link rel="stylesheet" href="css/site.css?v=gear-mark">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a id="top" class="wordmark" href="./">
+        <img src="resources/monogram.png?v=gear" width="34" height="34" alt="">
+        <span>Daniel Smullen</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="publications.html">Publications</a>
+        <a href="experience.html">Experience</a>
+        <a href="about.html">About</a>
+        <a class="nav-cv icon-link" href="resources/Daniel_Smullen_CV.pdf" aria-label="CV, PDF document">
+          <svg class="link-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="img/site-icons.svg#cv"></use></svg>
+          CV
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1" class="shell">
+    <header class="page-heading">
+      <h1>Projects</h1>
+      <a class="archive-profile icon-link" href="https://github.com/drspangle">
+        <svg class="link-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="img/site-icons.svg#github"></use></svg>
+        Profile on GitHub
+      </a>
+    </header>
+
+    <section class="work-navigation related-navigation related-navigation--intro" aria-labelledby="continue-heading">
+      <h2 id="continue-heading">Read the work in more detail</h2>
+      <nav aria-labelledby="continue-heading">
+        <ul class="work-links">
+          <li>
+            <a class="work-link" href="publications.html#refereed" aria-labelledby="next-refereed" aria-describedby="next-refereed-summary">
+              <span class="work-link-title" id="next-refereed">Research papers</span>
+              <span class="work-link-arrow" aria-hidden="true">→</span>
+              <span class="work-link-summary" id="next-refereed-summary">Read the studies behind the work on privacy controls, connected devices, and privacy engineering.</span>
+            </a>
+          </li>
+          <li>
+            <a class="work-link" href="publications.html#standards" aria-labelledby="next-standards" aria-describedby="next-standards-summary">
+              <span class="work-link-title" id="next-standards">Standards and drafts</span>
+              <span class="work-link-arrow" aria-hidden="true">→</span>
+              <span class="work-link-summary" id="next-standards-summary">See the IETF drafts and the published Design Assurance Standard.</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </section>
+
+    <nav class="jump-nav" aria-label="Project topics">
+      <ul class="inline-links">
+        <li><a href="#privacy-infrastructure">Privacy infrastructure and standards</a></li>
+        <li><a href="#ai-and-governance">AI and data governance</a></li>
+        <li><a href="#usable-privacy">Usable privacy research</a></li>
+        <li><a href="#earlier-work">Earlier engineering work</a></li>
+      </ul>
+    </nav>
+
+    <section id="privacy-infrastructure" class="content-section">
+      <h2>Privacy infrastructure and standards</h2>
+      <article class="entry with-image" id="project-ppd">
+        <img class="entry-emblem" loading="lazy" src="./img/ppd-project.png" width="150" height="150" alt="">
+        <div>
+          <h3>Privacy Preference Declaration (PPD) for Home Networks</h3>
+          <p class="entry-meta">2025–Present</p>
+          <p>Brian Scriber and I are developing a way for households to signal privacy preferences to connected devices. Privacy Preference Declarations give participating devices a common way to retrieve and acknowledge a household policy and use a shared vocabulary to describe data handling.</p>
+          <p>We presented the work to the IETF IoT Operations Working Group and announced a working reference implementation for reviewers in November 2026.</p>
+          <p class="entry-meta"><a href="about.html#implement-and-verify">How I make requirements verifiable</a></p>
+          <ul class="inline-links">
+            <li><a href="publications.html#standards">Architecture, protocol, and taxonomy drafts</a></li>
+            <li><a href="publications.html#talk-ietf-127-ppd">IETF 127 presentation</a></li>
+            <li><a href="https://mailarchive.ietf.org/arch/msg/iotops/LmoJTTBcjlQJkUpgKR3RCvrT290/">IETF discussion</a></li>
+            <li><a href="publications.html#pub-ppd-isope">IEEE paper</a></li>
+            <li><a href="experience.html#role-cablelabs">My role at CableLabs</a></li>
+          </ul>
+          <details class="entry-details">
+            <summary>Draft links</summary>
+            <div class="project-resources">
+              <div class="project-resource">
+                <strong>Privacy Preference Declaration for Home Networks</strong>
+                <span>IETF Internet-Draft</span>
+                <ul class="inline-links">
+                  <li><a href="https://datatracker.ietf.org/doc/draft-dsmullen-ppd-architecture/">Datatracker</a></li>
+                  <li><a href="https://drspangle.github.io/draft-dsmullen-ppd-architecture/draft-dsmullen-ppd-architecture.html">Latest Draft</a></li>
+                </ul>
+              </div>
+              <div class="project-resource">
+                <strong>Privacy Preference Declaration Protocol Specification</strong>
+                <span>IETF Internet-Draft</span>
+                <ul class="inline-links">
+                  <li><a href="https://datatracker.ietf.org/doc/draft-dsmullen-ppd-protocol/">Datatracker</a></li>
+                  <li><a href="https://drspangle.github.io/draft-dsmullen-ppd-protocol/draft-dsmullen-ppd-protocol.html">Latest Draft</a></li>
+                </ul>
+              </div>
+              <div class="project-resource">
+                <strong>Privacy Preference Declaration Taxonomy</strong>
+                <span>IETF Internet-Draft</span>
+                <ul class="inline-links">
+                  <li><a href="https://datatracker.ietf.org/doc/draft-dsmullen-ppd-taxonomy/">Datatracker</a></li>
+                  <li><a href="https://drspangle.github.io/draft-dsmullen-ppd-taxonomy/draft-dsmullen-ppd-taxonomy.html">Latest Draft</a></li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="entry with-image" id="project-design-assurance">
+        <img src="img/iopd-logo.png" class="entry-emblem entry-emblem--inverse" width="150" height="75" alt="" loading="lazy">
+        <div>
+          <h3>Design Assurance Standard</h3>
+          <p class="entry-meta">2025 · Institute of Operational Privacy Design</p>
+          <p>I co-authored the Design Assurance Standard as a member of the IOPD Standards Committee. The work defines controls and evidence that can support an organization’s privacy-by-design claims for a product, service, or business process.</p>
+          <p class="entry-meta"><a href="about.html#implement-and-verify">How I make requirements verifiable</a></p>
+          <ul class="inline-links">
+            <li><a href="publications.html#standard-iopd-assurance">Published standard</a></li>
+          </ul>
+        </div>
+      </article>
+      <article class="entry with-image" id="project-iot-resource-registry">
+        <img class="entry-emblem" loading="lazy" src="./img/IoT-privacy-infrastructure.png" width="150" height="150" alt="">
+        <div>
+          <h3>IoT Resource Registry</h3>
+          <p class="entry-meta">2017–2019</p>
+          <p>The IoT Resource Registry was part of the larger Personalized Privacy Assistant and IoT Privacy Infrastructure work at <a href="https://www.cmu.edu/">Carnegie Mellon</a>. It gave IoT service providers a structured way to describe nearby services, devices, resources, data practices, and user choices so privacy assistants could surface contextual notice and choice in connected environments.</p>
+          <p>The project connected IoT privacy infrastructure, usable privacy and security, service discovery, metadata modeling, user consent, and privacy preference management. It helped translate machine-readable descriptions of IoT resources into user-facing privacy and security controls for smart spaces, sensors, mobile devices, and context-aware systems.</p>
+          <p>Supervisor: <a href="https://s3d.cmu.edu/people/core-faculty/sadeh-norman.html">Dr. Norman Sadeh</a>, <a href="https://www.cmu.edu/">Carnegie Mellon University</a></p>
+          <details class="entry-details">
+            <summary>Research details and resources</summary>
+            <div class="project-support">
+              <strong>Funding support</strong>
+              <span>DARPA/AFRL Brandeis grant FA8750-15-2-0277</span>
+              <span>NSF SaTC grants CNS-15-13957, CNS-1801316, and CNS-1914486</span>
+            </div>
+            <div class="project-resources">
+              <div class="project-resource">
+                <strong>Internet of Things Privacy Infrastructure (Patent Pending)</strong>
+                <span>Carnegie Mellon University, 2018-2019</span>
+              </div>
+              <div class="project-resource">
+                <strong>DARPA Brandeis: A Privacy Assistant for the Internet of Things</strong>
+                <span>Carnegie Mellon University, 2017-2019</span>
+              </div>
+            </div>
+            <ul class="inline-links">
+              <li><a href="https://www.privacyassistant.org/iot/">IoT Privacy Infrastructure</a></li>
+            </ul>
+            <ul class="inline-links">
+              <li><a href="https://cups.cs.cmu.edu/privacy-day/2019/posters/Smullen_Feng_IoT_Privacy_Infrastructure.pdf">Carnegie Mellon project poster</a></li>
+              <li><a href="publications.html#pub-ppa-iot">IEEE paper</a></li>
+            </ul>
+          </details>
+        </div>
+      </article>
+      <article class="entry with-image" id="project-eddy">
+        <img class="entry-emblem" loading="lazy" src="./img/eddy.png" width="150" height="150" alt="">
+        <div>
+          <h3>Eddy: A Privacy Requirements Specification Language</h3>
+          <p class="entry-meta">2016</p>
+          <p>Eddy is a privacy requirements specification language that privacy analysts can use to express rules over the collection, use, transfer, and retention of personal and technical information. The language uses a SQL-like syntax to state whether an action is permitted or prohibited and to restrict those statements by data subject, purpose, actor, and system context.</p>
+          <p>Eddy specifications compile into Description Logic so analysts can automatically detect conflicting requirements, reason over data flows, and trace privacy obligations within and across software architecture specifications. The project connects privacy requirements engineering, formal methods, policy analysis, data retention, compliance reasoning, and privacy-by-design for complex systems.</p>
+          <p>Supervisor: <a href="https://s3d.cmu.edu/people/core-faculty/breaux-travis.html">Dr. Travis Breaux</a>, <a href="https://www.cmu.edu/">Carnegie Mellon University</a></p>
+          <p class="entry-meta"><a href="about.html#system-behavior">How I define system behavior</a></p>
+          <details class="entry-details">
+            <summary>Research details and resources</summary>
+            <div class="project-support">
+              <strong>Funding support</strong>
+              <span>NSF grant CNS-1330596</span>
+              <span>U.S. Office of Naval Research grant N002441410028</span>
+              <span>National Security Agency support</span>
+            </div>
+            <ul class="inline-links">
+              <li><a href="https://cmu-relab.github.io/eddy/">Project Site</a></li>
+              <li><a href="https://github.com/cmu-relab/eddy">View on GitHub</a></li>
+            </ul>
+            <ul class="inline-links">
+              <li><a href="publications.html#pub-eddy-modeling-hotsos">Research paper</a></li>
+            </ul>
+          </details>
+        </div>
+      </article>
+    </section>
+
+    <section id="ai-and-governance" class="content-section">
+      <h2>AI and data governance</h2>
+      <article class="entry with-image" id="project-alexa-plus-feedback">
+        <img class="entry-emblem" loading="lazy" src="./img/amazon-logo.png" width="150" height="150" alt="">
+        <div>
+          <h3>Alexa+ Feedback Processing Pipeline</h3>
+          <p class="entry-meta">2023–2024</p>
+          <p>In my <a href="experience.html#role-amazon-alexa">applied science role at Amazon Lab126</a>, I built a language-model pipeline to extract trust, safety, and product-quality signals from Alexa+ customer feedback without training a separate model for the task.</p>
+          <p class="entry-meta"><a href="about.html#system-behavior">How I define system behavior</a></p>
+          <details class="entry-details">
+            <summary>Project details</summary>
+            <p>At <a href="https://www.lab126.com/">Amazon Lab126</a>'s Alexa Sensitive Content Intelligence team, I built an LLM-based feedback-processing pipeline for Alexa+ that used off-the-shelf large language models to analyze chat transcripts containing customer feedback. The system framed transcript analysis as a reading-comprehension and information-extraction problem, using prompt engineering and structured extraction to identify actionable trust, safety, and product-quality signals from natural conversational context.</p>
+            <p>This approach eliminated the need to develop custom BERT-style models and supporting training datasets for the feedback pipeline. It reduced engineering cost, development time, model maintenance, and data-labeling burden while preserving a scalable path for large-scale natural language processing, customer feedback analysis, and applied machine learning in production product workflows.</p>
+          </details>
+        </div>
+      </article>
+      <article class="entry with-image" id="project-generative-ai-data-use-policy">
+        <img class="entry-emblem" loading="lazy" src="./img/amazon-logo.png" width="150" height="150" alt="">
+        <div>
+          <h3>Generative AI Data Use Policy</h3>
+          <p class="entry-meta">2023</p>
+          <p>In my <a href="experience.html#role-amazon-privacy">Devices &amp; Services Trust and Privacy role</a>, I drafted Amazon Lab126’s internal generative AI data use guidance, translating privacy, legal, and product-risk requirements into guidance that engineering teams could apply.</p>
+          <p class="entry-meta"><a href="about.html#implement-and-verify">How I make requirements verifiable</a></p>
+          <details class="entry-details">
+            <summary>Project details</summary>
+            <p>In <a href="https://www.lab126.com/">Amazon Devices &amp; Services Trust and Privacy</a>, I served as penholder for an internal generative AI data use policy. The work helped translate privacy, legal, data governance, customer trust, and product-risk requirements into practical guidance for teams evaluating or building AI-enabled product features.</p>
+            <p>This policy work connected generative AI governance, privacy-by-design, data classification, responsible AI review, internal controls, and risk communication. It involved helping turn ambiguous legal and privacy requirements into implementable engineering language that product, legal, privacy, and leadership stakeholders could apply consistently.</p>
+          </details>
+        </div>
+      </article>
+      <article class="entry with-image" id="project-privacy-attestation-pii">
+        <img class="entry-emblem" loading="lazy" src="./img/amazon-logo.png" width="150" height="150" alt="">
+        <div>
+          <h3>Privacy Attestation PII Prediction and Explanation</h3>
+          <p class="entry-meta">2022–2023</p>
+          <p>I used interpretable decision trees and existing privacy review data to predict and explain how products might handle personally identifiable information.</p>
+          <details class="entry-details">
+            <summary>Project details</summary>
+            <p>In <a href="https://www.lab126.com/">Amazon Devices &amp; Services Trust and Privacy</a>, I built privacy engineering tooling to process data type classifications and cross-reference them with legal decisions on privacy-related attestations. The goal was to predict whether systems and attestations were likely to involve personally identifiable information by modeling relationships among product data types, privacy review outcomes, compliance reasoning, and documented legal decisions.</p>
+            <p>I developed an interpretable machine learning model using decision trees so the system could provide both predictions and explanations. The work connected privacy-by-design, compliance automation, data classification, PII detection, model explainability, and risk analysis, translating legal and privacy decision patterns into actionable engineering signals for product teams.</p>
+          </details>
+        </div>
+      </article>
+      <article class="entry with-image" id="project-maps">
+        <img class="entry-emblem" loading="lazy" src="./img/internetofthings.png" width="150" height="150" alt="">
+        <div>
+          <h3>Mobile App Privacy System (MAPS)</h3>
+          <p class="entry-meta">2019</p>
+          <p>MAPS was a large-scale mobile app privacy compliance analysis system developed with <a href="https://www.clarku.edu/faculty/profiles/peter-story/">Peter Story</a>, <a href="https://www.wesleyan.edu/about/directory/profile.html?id=szimmeck">Sebastian Zimmeck</a>, and collaborators at <a href="https://www.cmu.edu/">Carnegie Mellon</a> and <a href="https://www.fordham.edu/">Fordham</a>. In the original "Scaling Privacy Compliance Analysis to a Million Apps" study, we were the first to crawl and analyze the entire Google Play Store ecosystem, evaluating more than one million Android apps by comparing code-level privacy practices against privacy policy disclosures.</p>
+          <p>The project combined Android ecosystem crawling, privacy policy analysis, mobile app compliance automation, software measurement, and large-scale data processing to show that privacy review could scale beyond manual audits. The resulting tool and findings drew interest from public enforcement agencies, including the <a href="https://www.ftc.gov/">Federal Trade Commission</a> and the <a href="https://oag.ca.gov/">California</a> and <a href="https://ag.ny.gov/">New York</a> attorneys general, who used the system to investigate app privacy practices.</p>
+          <details class="entry-details">
+            <summary>Research details and resources</summary>
+            <div class="project-support">
+              <strong>Funding support</strong>
+              <span>NSF Frontier Grant on Usable Privacy Policies grants CNS-1330596, CNS-1330141, and CNS-1330214</span>
+              <span>NSF XSEDE grant ACI-1548562</span>
+            </div>
+            <div class="project-resources">
+              <div class="project-resource">
+                <strong>The Usable Privacy Policy Project</strong>
+                <span>Carnegie Mellon University, 2017-2019</span>
+              </div>
+              <div class="project-resource">
+                <strong>Mobile App Privacy Compliance System (Patent Pending)</strong>
+                <span>Carnegie Mellon University, 2017</span>
+              </div>
+            </div>
+            <div class="project-resources">
+              <div class="project-resource">
+                <strong>MAPS: Scaling Privacy Compliance Analysis to a Million Apps</strong>
+                <span>Proceedings on Privacy Enhancing Technologies, 2019</span>
+                <ul class="inline-links">
+                  <li><a href="https://petsymposium.org/popets/2019/popets-2019-0037.pdf">Paper</a></li>
+                  <li><a href="https://doi.org/10.2478/popets-2019-0037">DOI</a></li>
+                </ul>
+              </div>
+            </div>
+            <ul class="inline-links">
+              <li><a href="publications.html#pub-privacy-policies-scale">Related work on privacy policy analysis</a></li>
+            </ul>
+          </details>
+        </div>
+      </article>
+    </section>
+
+    <section id="usable-privacy" class="content-section">
+      <h2>Usable privacy research</h2>
+      <article class="entry with-image" id="project-privacy-engineering-profession">
+        <img class="entry-emblem" loading="lazy" src="./img/privacy-engineering-profession.png" width="150" height="150" alt="">
+        <div>
+          <h3>Defining Privacy Engineering as a Profession</h3>
+          <p class="entry-meta">2025</p>
+          <p>A study of how privacy engineering is practiced inside organizations, based on interviews with 27 practitioners. We documented the role’s core responsibilities, skills, and working relationships. <a href="publications.html#pub-privacy-engineering-profession">Read the paper.</a></p>
+          <details class="entry-details">
+            <summary>Project details</summary>
+            <p>This qualitative research project examined how privacy engineering is practiced inside organizations, based on interviews with 27 privacy engineers and adjacent practitioners. The study identifies recurring responsibilities, professional challenges, core competencies, and collaboration patterns for a technical role that sits between software engineering, product management, legal, compliance, security, and data governance teams.</p>
+            <p>The work clarifies privacy engineering as a technical profession rather than only a compliance function. It gives organizations and educators a stronger basis for privacy engineering job design, hiring expectations, skills assessment, professional development, training programs, and cross-functional privacy-by-design practice.</p>
+            <div class="project-support">
+              <strong>Funding support</strong>
+              <span>U.S. National Science Foundation grant CCF-2217771</span>
+            </div>
+            <div class="project-resources">
+              <div class="project-resource">
+                <strong>Defining Privacy Engineering as a Profession</strong>
+                <span>Proceedings on Privacy Enhancing Technologies, 2025</span>
+                <ul class="inline-links">
+                  <li><a href="https://petsymposium.org/popets/2025/popets-2025-0144.pdf">Paper</a></li>
+                  <li><a href="https://doi.org/10.56553/popets-2025-0144">DOI</a></li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+      </article>
+      <article class="entry with-image" id="project-usable-privacy-controls">
+        <img class="entry-emblem" loading="lazy" src="./img/usable-privacy-controls.png" width="150" height="150" alt="">
+        <div>
+          <h3>Usable Privacy and Security Controls</h3>
+          <p class="entry-meta">2020–2022</p>
+          <p>Research on usable controls for browsers, mobile apps, and connected devices, including studies of web privacy tools, Tor Browser adoption, and mobile payment security.</p>
+          <p class="entry-meta"><a href="about.html#understand-and-control">How I study privacy choices</a></p>
+          <details class="entry-details">
+            <summary>Project details</summary>
+            <p>This research thread studied several related, but distinct, problems in user-centered privacy and security: how people understand web privacy tools, how browser users want to control potentially intrusive data practices, and how informational and planning nudges can help people adopt protections such as Tor Browser and secure mobile payments.</p>
+            <p>The work connects human-computer interaction, behavioral economics, usable privacy and security, privacy engineering, and practical privacy and security control design. The browser-controls paper focuses on user preferences for managing intrusive practices in web browsers, while the adoption papers focus on misconceptions, tool awareness, intervention design, and nudges that help people translate privacy and security intentions into action.</p>
+            <div class="project-support">
+              <strong>Funding support</strong>
+              <span>DARPA/AFRL Brandeis grant FA8750-15-2-0277</span>
+              <span>NSF SaTC grants CNS-15-13957, CNS-1801316, and CNS-1914486</span>
+              <span>NSF grants CNS-1330596 and SES-1513957</span>
+              <span><a href="https://www.cylab.cmu.edu/">CyLab Security and Privacy Institute</a> fellowship support</span>
+            </div>
+            <div class="project-resources">
+              <div class="project-resource">
+                <strong>Engineering Usable Privacy and Security Affordances for Notice and Choice</strong>
+                <span>Carnegie Mellon University, 2020-2021</span>
+              </div>
+              <div class="project-resource">
+                <strong>Design and Evaluation of Security and Privacy Nudges</strong>
+                <span>Carnegie Mellon University, 2019-2020</span>
+              </div>
+            </div>
+            <div class="project-resources">
+              <div class="project-resource">
+                <strong>Increasing Adoption of Tor Browser Using Informational and Planning Nudges</strong>
+                <span>Proceedings on Privacy Enhancing Technologies, 2022</span>
+                <ul class="inline-links">
+                  <li><a href="https://petsymposium.org/popets/2022/popets-2022-0040.pdf">Paper</a></li>
+                  <li><a href="https://doi.org/10.2478/popets-2022-0040">DOI</a></li>
+                </ul>
+              </div>
+              <div class="project-resource">
+                <strong>Awareness, Adoption, and Misconceptions of Web Privacy Tools</strong>
+                <span>Proceedings on Privacy Enhancing Technologies, 2021</span>
+                <ul class="inline-links">
+                  <li><a href="https://petsymposium.org/popets/2021/popets-2021-0049.pdf">Paper</a></li>
+                  <li><a href="https://doi.org/10.2478/popets-2021-0049">DOI</a></li>
+                </ul>
+              </div>
+              <div class="project-resource">
+                <strong>Managing Potentially Intrusive Practices in the Browser: A User-Centered Perspective</strong>
+                <span>Proceedings on Privacy Enhancing Technologies, 2021</span>
+                <ul class="inline-links">
+                  <li><a href="https://petsymposium.org/popets/2021/popets-2021-0082.pdf">Paper</a></li>
+                  <li><a href="https://doi.org/10.2478/popets-2021-0082">DOI</a></li>
+                </ul>
+              </div>
+              <div class="project-resource">
+                <strong>From Intent to Action: Nudging Users Towards Secure Mobile Payments</strong>
+                <span>Sixteenth Symposium on Usable Privacy and Security, 2020</span>
+                <ul class="inline-links">
+                  <li><a href="https://www.usenix.org/system/files/soups2020-story.pdf">Paper</a></li>
+                  <li><a href="https://www.usenix.org/conference/soups2020/presentation/story">Citation</a></li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+      </article>
+    </section>
+
+    <section id="earlier-work" class="content-section">
+      <h2>Earlier engineering work</h2>
+      <details class="archive-entry">
+        <summary><span>Non-Local Interferometric SAR Parameter Estimator</span><span class="entry-meta">2015</span></summary>
+        <div class="with-image archive-content" id="project-nl-insar">
+          <img class="entry-emblem" loading="lazy" src="./img/uavsar.png" width="150" height="150" alt="">
+          <div>
+            <p>Synthetic aperture radar (SAR) and interferometric SAR (InSAR) images suffer from granular speckle noise that must be reduced before scientific analysis. At <a href="https://www.jpl.nasa.gov/">NASA JPL</a>, we implemented enhancements to Deledalle's NL-InSAR denoising filter to improve the algorithm's speed-quality tradeoff while preserving interferometric phase, coherence, and image structure.</p>
+            <p>The implementation used high-performance computing, cross-platform Python/C11, OpenMP multithreading, MPI multiprocessing, and workstation-to-supercluster portability for full-sized <a href="https://science.jpl.nasa.gov/projects/UAVSAR/">UAVSAR</a> imagery. The pipeline reduced processing time from weeks to minutes and supported production radar science workflows in remote sensing and scientific image processing.</p>
+            <p>Supervisor: <a href="https://orcid.org/0000-0003-2391-4537">Dr. Razi Ahmed</a>, <a href="https://www.jpl.nasa.gov/">Jet Propulsion Laboratory</a></p>
+          </div>
+        </div>
+      </details>
+      <details class="archive-entry">
+        <summary><span>NL-InSAR with Gaussian-Laplacian Pyramids</span><span class="entry-meta">2015</span></summary>
+        <div class="with-image archive-content" id="project-nl-insar-pyramids">
+          <img class="entry-emblem" loading="lazy" src="./img/uavsar_pyr.png" width="150" height="150" alt="">
+          <div>
+            <p>This project extended NL-InSAR filtering for interferometric Synthetic Aperture Radar by using Gaussian-Laplacian image pyramids to reduce the "canvas effect" introduced by some non-local filtering approaches. The method preserved fine image structures while improving estimation of reflectivity, interferometric phase, and coherence.</p>
+            <p>The work combined remote sensing, numerical image processing, algorithm design, scientific computing, and high-performance implementation for <a href="https://science.jpl.nasa.gov/projects/UAVSAR/">UAVSAR</a> data. It complemented the broader <a href="https://www.jpl.nasa.gov/">JPL</a> InSAR pipeline by improving denoising quality and exploring scalable approaches for resolution-preserving radar image analysis.</p>
+            <p>Supervisor: <a href="https://orcid.org/0000-0003-2391-4537">Dr. Razi Ahmed</a>, <a href="https://www.jpl.nasa.gov/">Jet Propulsion Laboratory</a></p>
+          </div>
+        </div>
+      </details>
+      <details class="archive-entry">
+        <summary><span>Incident Recognition and Intelligence System (IRIS)</span><span class="entry-meta">2014</span></summary>
+        <div class="with-image archive-content" id="project-iris">
+          <img class="entry-emblem" loading="lazy" src="./img/IRIS.png" width="150" height="150" alt="">
+          <div>
+            <p>IRIS is an integrated intelligence management system for highway incident recognition, combining a web frontend for road conditions and incident video review with a computer vision backend for autonomous, scalable highway surveillance. The system supported incident detection, video capture, statistical aggregation, and operational situational awareness for transportation monitoring.</p>
+            <p>The project combined computer vision, full-stack software engineering, data visualization, traffic systems, and real-time monitoring in a capstone-scale engineering prototype. IRIS won first place in the <a href="https://ontariotechu.ca/">UOIT (now Ontario Tech University)</a> Capstone ECSE Engineering Design Challenge 2014.</p>
+            <p>Supervisor: <a href="https://brocku.ca/mathematics-science/engineering/faculty-staff/shahryar-rahnamayan/">Dr. Shahryar Rahnamayan</a>, Associate Professor, <a href="https://ontariotechu.ca/">UOIT (now Ontario Tech University)</a></p>
+            <p>Special thanks to <a href="https://civmin.utoronto.ca/home/about-us/directory/professors/baher-abdulhai/">Dr. Baher Abdulhai</a> and Asmus Georgi at <a href="https://www.utoronto.ca/">University of Toronto</a>, and Steve Spadafora at MTO for their funding and collaboration.</p>
+            <ul class="inline-links">
+              <li><a href="./resources/IRIS_Poster.pdf">Poster</a></li>
+              <li><a href="./resources/IRIS.ppsx">Presentation</a></li>
+            </ul>
+          </div>
+        </div>
+      </details>
+      <details class="archive-entry">
+        <summary><span>Automated Marking System (AMS)</span><span class="entry-meta">2014</span></summary>
+        <div class="with-image archive-content" id="project-ams">
+          <img class="entry-emblem" loading="lazy" src="./img/AMS.png" width="150" height="150" alt="">
+          <div>
+            <p>AMS was a Ruby on Rails web application for creating, distributing, and automatically grading introductory programming assignments at <a href="https://ontariotechu.ca/">UOIT (now Ontario Tech University)</a>. The system compiled, executed, and evaluated student submissions in a protected environment while providing instructors and students with immediate results, code quality metrics, and cheating-detection signals.</p>
+            <p>The project combined web application development, automated testing, static analysis, dynamic analysis, sandboxed execution, educational technology, and software quality automation. It was designed to improve feedback speed, grading consistency, and course administration for programming education.</p>
+            <p>Supervisor: <a href="https://cet.ecu.edu/csci/about-us/faculty-staff/kamran-sartipi/">Dr. Kamran Sartipi</a>, Associate Professor, <a href="https://ontariotechu.ca/">UOIT (now Ontario Tech University)</a></p>
+            <ul class="inline-links">
+              <li><a href="./resources/AMS.ppsx">Presentation</a></li>
+            </ul>
+          </div>
+        </div>
+      </details>
+      <details class="archive-entry">
+        <summary><span>Policy IDE, TOSServ, Finger2IPv6</span><span class="entry-meta">2013</span></summary>
+        <div class="with-image archive-content" id="project-policy-ide">
+          <img class="entry-emblem" loading="lazy" src="./img/policyide.png" width="150" height="150" alt="">
+          <div>
+            <p>Policy IDE, TOSServ, and Finger2IPv6 were TinyOS-based wireless sensor network tools developed under an NSERC Undergraduate Research Award. The work supported policy-based programming for embedded systems, including an integrated development environment for debugging policy-driven applications, server-side support for TinyOS workflows, and IPv6-enabled remote development through Finger2IPv6.</p>
+            <p>The projects combined embedded systems, wireless sensor networks, policy programming, distributed systems, IPv6 networking, developer tooling, and open-source software engineering. They were published and presented at EUSPN-2013, posted through the Stanford TinyOS community, and released in GitHub branches.</p>
+            <p>Supervisor: <a href="https://engineering.ontariotechu.ca/people/ecse/ramiro.liscano.php">Dr. Ramiro Liscano</a>, Associate Dean, <a href="https://ontariotechu.ca/">UOIT (now Ontario Tech University)</a></p>
+            <ul class="inline-links">
+              <li><a href="https://github.com/drspangle/tinyos-main">GitHub: tinyos-main</a></li>
+              <li><a href="https://github.com/drspangle/tinyos-main/tree/Finger2IPv6">GitHub: Finger2IPv6 branch</a></li>
+            </ul>
+          </div>
+        </div>
+      </details>
+      <details class="archive-entry">
+        <summary><span>Military Logistics Management System (MLMS)</span><span class="entry-meta">2013</span></summary>
+        <div class="with-image archive-content" id="project-mlms">
+          <img class="entry-emblem" loading="lazy" src="./img/militarylog.png" width="150" height="150" alt="">
+          <div>
+            <p>MLMS was a military logistics management and large-scale visualization system built for the <a href="https://ontariotechu.ca/">UOIT (now Ontario Tech University)</a> Data Management Systems course. The ASP.NET web application delivered supply, personnel, and operational information through a secure logistics dashboard and a Logistics Management View for rapid status assessment.</p>
+            <p>The system combined database design, web application development, role-aware access, logistics data modeling, geospatial-style visualization, and operational reporting. It also provided real-time battlespace updates through an Order of Battle imagery workflow for command-and-control style situational awareness.</p>
+            <p>Supervisor: <a href="https://faculty.washington.edu/ealmasri/">Dr. Eyhab Al-Masri</a>, Senior Lecturer, <a href="https://ontariotechu.ca/">UOIT (now Ontario Tech University)</a></p>
+            <ul class="inline-links">
+              <li><a href="./resources/mlms_presentation.pdf">Presentation</a></li>
+              <li><a href="./resources/mlms_report.pdf"><i class=" fa fa-file-o"></i> Report</a></li>
+            </ul>
+          </div>
+        </div>
+      </details>
+      <details class="archive-entry">
+        <summary><span>sneakyFS File System Design and Implementation</span><span class="entry-meta">2012</span></summary>
+        <div class="with-image archive-content" id="project-sneakyfs">
+          <img class="entry-emblem" loading="lazy" src="./img/sneakyfs.png" width="150" height="150" alt="">
+          <div>
+            <p>sneakyFS is a UNIX-style file system implemented in C on a simulated hard disk. It uses hybrid indexed and linked allocation to manage disk space efficiently while supporting large disks, deep directory trees, and large files.</p>
+            <p>The project incorporated transparent encryption, journaling, universal unique identifiers, low-level memory management, data structures, and object-oriented design patterns in C. It won "Best Project" distinction in the <a href="https://ontariotechu.ca/">UOIT (now Ontario Tech University)</a> Operating Systems course and demonstrates systems programming, file-system architecture, and secure storage design.</p>
+            <p>Supervisor: <a href="https://cet.ecu.edu/csci/about-us/faculty-staff/kamran-sartipi/">Dr. Kamran Sartipi</a>, Associate Professor, <a href="https://ontariotechu.ca/">UOIT (now Ontario Tech University)</a></p>
+            <ul class="inline-links">
+              <li><a href="https://faculty.uoit.ca/sartipi/courses/OS/f12/">External Link</a></li>
+              <li><a href="https://faculty.uoit.ca/sartipi/courses/OS/f12/3.LabProjects/Lab-3-UnixFileSys/8.Student-presentations/2012/SneakyFS-Docs/SneakyFS.pdf"><i class=" fa fa-file-o"></i> Presentation</a></li>
+              <li><a href="https://faculty.uoit.ca/sartipi/courses/OS/f12/3.LabProjects/Lab-3-UnixFileSys/8.Student-presentations/2012/SneakyFS-Docs/sneakyFS%20design%20brief.pdf"><i class=" fa fa-file-o"></i> Design Brief</a></li>
+            </ul>
+          </div>
+        </div>
+      </details>
+      <details class="archive-entry">
+        <summary><span>Datacenter Utilization Research Study</span><span class="entry-meta">2012</span></summary>
+        <div class="with-image archive-content" id="project-datacenter-utilization">
+          <img class="entry-emblem" loading="lazy" src="./img/datacentersnc.png" width="150" height="150" alt="">
+          <div>
+            <p>This research study assessed mission-critical datacenter utilization, availability, and performance for SNC-Lavalin Global Information Technologies risk management and infrastructure remediation. The work quantified business value, workload, and operational dependency for critical server assets at the West Mall campus datacenter.</p>
+            <p>The study combined infrastructure risk assessment, availability analysis, performance measurement, disaster recovery planning, asset utilization modeling, and executive reporting. The findings informed a practical remediation plan for improving resilience, capacity planning, and infrastructure investment decisions.</p>
+            <p>Supervisor: M. Ross, Senior Vice-President, SNC-Lavalin Global Information Technologies</p>
+          </div>
+        </div>
+      </details>
+      <details class="archive-entry">
+        <summary><span>Laboratory Information Management System (LIMS)</span><span class="entry-meta">2009</span></summary>
+        <div class="with-image archive-content" id="project-lims">
+          <img class="entry-emblem" loading="lazy" src="./img/lims.png" width="150" height="150" alt="">
+          <div>
+            <p>This project supported collaborative development of ISO 9000-certified laboratory information management software for production geotechnical and materials-testing workflows. The system managed sample intake, logging, categorization, process queues, laboratory status tracking, and reporting for active laboratory operations.</p>
+            <p>The work combined database-backed workflow automation, quality management, production software support, laboratory information management, and regulated-process documentation. It bridged engineering operations, laboratory QA/QC, and software maintenance during live infrastructure project delivery.</p>
+            <p>Supervisor: <a href="https://experts.mcmaster.ca/display/jemery">Dr. John Emery</a>, P.Eng., President, JEGEL</p>
+          </div>
+        </div>
+      </details>
+      <details class="archive-entry">
+        <summary><span>Trans-Canada Highway Rehabilitation Geoinformatics</span><span class="entry-meta">2009</span></summary>
+        <div class="with-image archive-content" id="project-transcanada-geoinformatics">
+          <img class="entry-emblem" loading="lazy" src="./img/transcanadarehab.png" width="150" height="150" alt="">
+          <div>
+            <p>This geoinformatics project supported large-scale asphalt rehabilitation planning on the Trans-Canada Highway across more than 300 km around Banff. The work produced technical drawings and location data for probe holes, highway layout, pavement conditions, and remediation planning.</p>
+            <p>The project combined civil engineering support, geospatial data management, CAD-style technical drafting, field-data coordination, pavement rehabilitation, and infrastructure project documentation. It helped translate subsurface sampling and highway-condition data into actionable plans for construction and remediation teams.</p>
+            <p>Supervisor: Alain Duclos, P.Eng., Senior Engineer, JEGEL</p>
+          </div>
+        </div>
+      </details>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p class="footer-name">Daniel Smullen</p>
+      <nav aria-label="Footer">
+        <ul class="inline-links">
+          <li>
+            <a class="icon-link" href="about.html#contact">
+              <svg class="link-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="img/site-icons.svg#mail"></use></svg>
+              Contact
+            </a>
+          </li>
+          <li>
+            <a class="icon-link" href="resources/Daniel_Smullen_CV.pdf" aria-label="CV, PDF document">
+              <svg class="link-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="img/site-icons.svg#cv"></use></svg>
+              CV
+            </a>
+          </li>
+          <li><a href="#top">Back to top <span aria-hidden="true">↑</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

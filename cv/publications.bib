@@ -1,3 +1,32 @@
+% Reuse each DOI in the metadata and in the IEEEtran note printed in the CV.
+@string{doi_ebert2026risktransparency = "10.1016/j.telpol.2026.103195"}
+@string{doi_smullen2025ppd = "10.1109/isope67098.2025.00022"}
+@string{doi_delalamo2025crossstakeholder = "10.4230/DagRep.15.1.1"}
+@string{doi_samarin2025defining = "10.56553/popets-2025-0144"}
+@string{doi_story2022increasing = "10.2478/popets-2022-0040"}
+@string{doi_story2021awareness = "10.2478/popets-2021-0049"}
+@string{doi_smullen2021managing = "10.2478/popets-2021-0082"}
+@string{doi_smullen2020best = "10.2478/popets-2020-0011"}
+@string{doi_zimmeck2019maps = "10.2478/popets-2019-0037"}
+@string{doi_wilson2018analyzing = "10.1145/3230665"}
+@string{doi_das2018personalized = "10.1109/MPRV.2018.03367733"}
+@string{doi_bhatia2016privacy = "10.1145/2994539.2994541"}
+@string{doi_smullen2016modeling = "10.1145/2898375.2898381"}
+@string{doi_breaux2015detecting = "10.1109/RE.2015.7320419"}
+@string{doi_smullen2014genetic = "10.1109/CEC.2014.6900591"}
+@string{doi_qwasmi2013integrated = "10.1016/j.procs.2013.09.030"}
+
+@article{ebert2026risktransparency,
+  author = {Ebert, Nico and Fischer-H{\"u}bner, Simone and Human, Soheil and Kitkowska, Agnieszka and Kollnig, Konrad and Mitrovi{\'c}, Jelena and Pan, Shidong and Schaltegger, Thierry and Schaub, Florian and \textbf{D. Smullen} and Xian, Lu},
+  title = {From procedures to peril: Towards risk transparency in information privacy for users},
+  journal = {Telecommunications Policy},
+  volume = {50},
+  number = {5},
+  year = {2026},
+  doi = doi_ebert2026risktransparency,
+  note = "Art. no. 103195. \cvdoi " # doi_ebert2026risktransparency # "\relax"
+}
+
 @inproceedings{smullen2025ppd,
   author = {{\textbf{D. Smullen}}},
   title = {{Privacy Preference Declarations}: Signed Receipts for Expectation-Aligned Smart Homes},
@@ -5,7 +34,8 @@
   pages = {14--17},
   year = {2025},
   publisher = {IEEE},
-  doi = {10.1109/isope67098.2025.00022}
+  doi = doi_smullen2025ppd,
+  note = "\cvdoi " # doi_smullen2025ppd # "\relax"
 }
 
 @incollection{delalamo2025crossstakeholder,
@@ -19,7 +49,8 @@
   pages = {29--32},
   year = {2025},
   publisher = {Schloss Dagstuhl -- Leibniz-Zentrum f{\"u}r Informatik},
-  doi = {10.4230/DagRep.15.1.1}
+  doi = doi_delalamo2025crossstakeholder,
+  note = "\cvdoi " # doi_delalamo2025crossstakeholder # "\relax"
 }
 
 @article{samarin2025defining,
@@ -30,7 +61,8 @@
   number = {4},
   pages = {549--565},
   year = {2025},
-  doi = {10.56553/popets-2025-0144}
+  doi = doi_samarin2025defining,
+  note = "\cvdoi " # doi_samarin2025defining # "\relax"
 }
 
 @article{story2022increasing,
@@ -41,18 +73,8 @@
   number = {2},
   pages = {152--183},
   year = {2022},
-  doi = {10.2478/popets-2022-0040}
-}
-
-@phdthesis{smullen2021dissertation,
-  author = {{\textbf{D. Smullen}}},
-  title = {Informing the Design and Refinement of Privacy and Security Controls},
-  school = {Carnegie Mellon University},
-  type = {PhD dissertation},
-  number = {CMU-ISR-21-111},
-  month = sep,
-  year = {2021},
-  doi = {10.1184/r1/19196612.v1}
+  doi = doi_story2022increasing,
+  note = "\cvdoi " # doi_story2022increasing # "\relax"
 }
 
 @article{story2021awareness,
@@ -63,7 +85,8 @@
   number = {3},
   pages = {308--333},
   year = {2021},
-  doi = {10.2478/popets-2021-0049}
+  doi = doi_story2021awareness,
+  note = "\cvdoi " # doi_story2021awareness # "\relax"
 }
 
 @article{smullen2021managing,
@@ -74,7 +97,8 @@
   number = {4},
   pages = {500--527},
   year = {2021},
-  doi = {10.2478/popets-2021-0082}
+  doi = doi_smullen2021managing,
+  note = "\cvdoi " # doi_smullen2021managing # "\relax"
 }
 
 @inproceedings{story2020intent,
@@ -94,7 +118,8 @@
   number = {1},
   pages = {195--215},
   year = {2020},
-  doi = {10.2478/popets-2020-0011}
+  doi = doi_smullen2020best,
+  note = "\cvdoi " # doi_smullen2020best # "\relax"
 }
 
 @article{zimmeck2019maps,
@@ -105,7 +130,8 @@
   number = {3},
   pages = {66--86},
   year = {2019},
-  doi = {10.2478/popets-2019-0037}
+  doi = doi_zimmeck2019maps,
+  note = "\cvdoi " # doi_zimmeck2019maps # "\relax"
 }
 
 @inproceedings{story2019natural,
@@ -126,7 +152,8 @@
   numpages = {29},
   month = dec,
   year = {2018},
-  doi = {10.1145/3230665}
+  doi = doi_wilson2018analyzing,
+  note = "\cvdoi " # doi_wilson2018analyzing # "\relax"
 }
 
 @article{das2018personalized,
@@ -137,15 +164,8 @@
   number = {3},
   pages = {35--46},
   year = {2018},
-  doi = {10.1109/MPRV.2018.03367733}
-}
-
-@techreport{smullen2017securityacquisition,
-  author = {\textbf{D. Smullen} and Breaux, Travis},
-  title = {Improving Security in Software Acquisition with Data Retention Specifications},
-  institution = {US Navy Acquisition Research Program Sponsored Report Series},
-  year = {2017},
-  url = {https://calhoun.nps.edu/handle/10945/58892}
+  doi = doi_das2018personalized,
+  note = "\cvdoi " # doi_das2018personalized # "\relax"
 }
 
 @inproceedings{bhatia2016privacy,
@@ -154,7 +174,8 @@
   booktitle = {ACM Workshop on Information Sharing and Collaborative Security (WISCS)},
   pages = {57--64},
   year = {2016},
-  doi = {10.1145/2994539.2994541}
+  doi = doi_bhatia2016privacy,
+  note = "\cvdoi " # doi_bhatia2016privacy # "\relax"
 }
 
 @inproceedings{smullen2016modeling,
@@ -163,7 +184,8 @@
   booktitle = {Proceedings of the Symposium and Bootcamp on the Science of Security},
   pages = {118--120},
   year = {2016},
-  doi = {10.1145/2898375.2898381}
+  doi = doi_smullen2016modeling,
+  note = "\cvdoi " # doi_smullen2016modeling # "\relax"
 }
 
 @inproceedings{breaux2015detecting,
@@ -172,15 +194,8 @@
   booktitle = {IEEE International Requirements Engineering Conference},
   pages = {166--175},
   year = {2015},
-  doi = {10.1109/RE.2015.7320419}
-}
-
-@techreport{smullen2015rapidrecertification,
-  author = {{\textbf{D. Smullen}} and Breaux, Travis},
-  title = {Toward Rapid Recertification Using Formal Analysis},
-  institution = {US Navy Acquisition Research Program Sponsored Report Series},
-  year = {2015},
-  url = {https://www.acquisitionresearch.net/publications/detail/1532/}
+  doi = doi_breaux2015detecting,
+  note = "\cvdoi " # doi_breaux2015detecting # "\relax"
 }
 
 @inproceedings{smullen2014genetic,
@@ -189,7 +204,8 @@
   booktitle = {IEEE Congress on Evolutionary Computation (CEC)},
   pages = {504--511},
   year = {2014},
-  doi = {10.1109/CEC.2014.6900591}
+  doi = doi_smullen2014genetic,
+  note = "\cvdoi " # doi_smullen2014genetic # "\relax"
 }
 
 @article{qwasmi2013integrated,
@@ -199,5 +215,6 @@
   volume = {21},
   pages = {225--233},
   year = {2013},
-  doi = {10.1016/j.procs.2013.09.030}
+  doi = doi_qwasmi2013integrated,
+  note = "\cvdoi " # doi_qwasmi2013integrated # "\relax"
 }

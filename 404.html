@@ -1,47 +1,66 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <!-- META -->
-    <title>404'd!</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="The requested page could not be found on Daniel Smullen's personal website." />
-    <meta name="robots" content="noindex" />
-    <link rel="canonical" href="https://www.daniel-smullen.com/404.html" />
-    <!-- CSS -->
-    <link rel="stylesheet" type="text/css" href="/css/danielsmullen.css" media="all" />
-    <link rel="stylesheet" type="text/css" href="/css/style.css" media="all" />
-    <script src="https://kit.fontawesome.com/2599e8cb49.js" crossorigin="anonymous"></script>
-    <link rel="icon" type="image/png" href="/resources/favicon.png">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141a21">
+  <title>Page not found | Daniel Smullen</title>
+  <meta name="description" content="The requested page could not be found on Daniel Smullen’s website.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://www.daniel-smullen.com/404.html">
+  <meta property="og:title" content="Page not found | Daniel Smullen">
+  <meta property="og:description" content="The requested page could not be found on Daniel Smullen’s website.">
+  <meta property="og:url" content="https://www.daniel-smullen.com/404.html">
+  <link rel="icon" type="image/png" sizes="128x128" href="/resources/monogram.png?v=gear">
+  <link rel="stylesheet" href="/css/site.css?v=gear-mark">
 </head>
-
 <body>
-    <header class="col_12 site-header">
-        <h1 class="center">
-				<span class="fa-stack fa-lg" aria-hidden="true">
-					<i class="fa fa-square fa-stack-2x"></i>
-					<i class="fa fa-cogs fa-stack-1x fa-inverse"></i>
-				</span> Daniel Smullen
-			</h1>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a id="top" class="wordmark" href="/">
+        <img src="/resources/monogram.png?v=gear" width="34" height="34" alt="">
+        <span>Daniel Smullen</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/projects.html">Projects</a>
+        <a href="/publications.html">Publications</a>
+        <a href="/experience.html">Experience</a>
+        <a href="/about.html">About</a>
+        <a class="nav-cv icon-link" href="/resources/Daniel_Smullen_CV.pdf" aria-label="CV, PDF document">
+          <svg class="link-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/site-icons.svg#cv"></use></svg>
+          CV
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1" class="shell not-found">
+    <header class="page-heading">
+      <h1>Page not found</h1>
     </header>
-    <main class="grid">
-        <section id="not-found" class="tab-content not-found">
-            <div class="profile-intro">
-                <img src="/img/83b.png" width="300" height="300" alt="Illustration for a missing page" />
-                <h4>Oops!</h4>
-                <p>
-                    Error 404. The requested page was not found.
-                </p>
-                <a class="button medium green" href="https://mailhide.io/e/rfBDhFIm" target="_blank" rel="noopener noreferrer">
-                    <i class="fa fa-envelope-o" aria-hidden="true"></i> Email Me
-                </a>
-                <a class="button medium blue" href="/">
-                    Return home
-                </a>
-            </div>
-        </section>
-    </main>
+    <p><a href="/">Return to the homepage</a></p>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p class="footer-name">Daniel Smullen</p>
+      <nav aria-label="Footer">
+        <ul class="inline-links">
+          <li>
+            <a class="icon-link" href="/about.html#contact">
+              <svg class="link-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/site-icons.svg#mail"></use></svg>
+              Contact
+            </a>
+          </li>
+          <li>
+            <a class="icon-link" href="/resources/Daniel_Smullen_CV.pdf" aria-label="CV, PDF document">
+              <svg class="link-icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/site-icons.svg#cv"></use></svg>
+              CV
+            </a>
+          </li>
+          <li><a href="#top">Back to top <span aria-hidden="true">↑</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
 </body>
-
 </html>

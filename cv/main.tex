@@ -16,7 +16,9 @@
 % moderncv themes
 \moderncvstyle{casual}                             % style options are 'casual' (default), 'classic', 'oldstyle' and 'banking'
 \moderncvcolor{black}                               % color options 'blue' (default), 'orange', 'green', 'red', 'purple', 'grey' and 'black'
-\nopagenumbers{}                                  % uncomment to suppress automatic page numbering for CVs longer than one page
+\nopagenumbers{}                                  % use the custom page count in the footer
+\usepackage{multibib}
+\newcites{reports}{Dissertation and Technical Reports}
 
 % character encoding
 %\usepackage[utf8]{inputenc}                       % if you are not using xelatex ou lualatex, replace by the encoding you are using
@@ -46,38 +48,47 @@
 
 \makeatletter
 
-% Let BibTeX entries use the full text width instead of moderncv's date column.
-\renewenvironment{thebibliography}[1]%
+% Use the same reference numbering and layout for publications and drafts.
+\newcounter{cvreference}
+\newenvironment{cvreferences}%
   {%
-    \bibliographyhead{\refname}%
-    \begin{list}{\bibliographyitemlabel}%
+    \edef\cvreferenceoffset{\arabic{cvreference}}%
+    \small%
+    \begin{list}{\@biblabel{\arabic{cvreference}}}%
       {%
         \setlength{\topsep}{0pt}%
-        \setlength{\labelwidth}{0pt}%
-        \setlength{\labelsep}{0pt}%
-        \setlength{\leftmargin}{0pt}%
+        \setlength{\labelwidth}{\hintscolumnwidth}%
+        \setlength{\labelsep}{\separatorcolumnwidth}%
+        \setlength{\leftmargin}{\dimexpr\labelwidth+\labelsep\relax}%
         \setlength{\rightmargin}{0pt}%
         \setlength{\itemindent}{0pt}%
-        \setlength{\itemsep}{0.35em}%
+        \setlength{\itemsep}{0.45em}%
         \setlength{\parsep}{0pt}%
         \@openbib@code%
-        \usecounter{enumiv}%
-        \let\p@enumiv\@empty%
-        \renewcommand\theenumiv{\@arabic\c@enumiv}}%
+        \usecounter{cvreference}}%
+      \setcounter{cvreference}{\cvreferenceoffset}%
       \sloppy%
+      \RaggedRight%
       \interlinepenalty=10000\relax%
       \clubpenalty4000%
       \@clubpenalty \clubpenalty%
       \widowpenalty4000%
       \sfcode`\.\@m%
       \sfcode `\=1000\relax}%
+  {\end{list}}
+
+\renewenvironment{thebibliography}[1]%
+  {\section{\refname}\begin{cvreferences}}%
   {%
     \def\@noitemerr{\@latex@warning{Empty `thebibliography' environment}}%
-    \end{list}}
+    \end{cvreferences}}
 
-\newcommand{\fullwidthdraft}[3]{%
-  \par\addvspace{0.65em}%
-  \noindent\textbf{#1}, \textit{#2}. #3\par}
+% IEEEtran prints the note field but does not render the DOI field.
+\def\cvdoi#1\relax{\mbox{doi:~\href{https://doi.org/#1}{{\urlstyle{same}\nolinkurl{#1}}}}}
+
+\newcommand{\draftreference}[4]{%
+  \item #1, ``#2,'' \textit{Individual IETF Internet-Draft}. #3\par\nobreak
+  \noindent{\urlstyle{same}\url{#4}}\par}
 
 %\tikzset{
 %    tl@startyear/.append style={
@@ -107,36 +118,33 @@
 \name{Daniel}{Smullen}
 \title{Curriculum Vitae}                               % optional, remove / comment the line if not wanted
 %\address{221 TCS Hall, Carnegie Mellon University}{4665 Forbes Ave, Pittsburgh, Pennsylvania, 15213, USA}% optional, remove / comment the line if not wanted; the "postcode city" and "country" arguments can be omitted or provided empty
-\homepage{https://www.daniel-smullen.com}                         % optional, remove / comment the line if not wanted
+\homepage{www.daniel-smullen.com}                         % optional, remove / comment the line if not wanted
 \social[linkedin]{daniel-r-smullen}                        % optional, remove / comment the line if not wanted
 %\social[twitter]{daniel\_smullen}                             % optional, remove / comment the line if not wanted
 \social[github]{drspangle}                              % optional, remove / comment the line if not wanted
-%\extrainfo{additional information}                 % optional, remove / comment the line if not wanted
 %\photo[2in][0.8pt]{daniel.jpg}                       % optional, remove / comment the line if not wanted; '64pt' is the height the picture must be resized to, 0.4pt is the thickness of the frame around it (put it to 0pt for no frame) and 'picture' is the name of the picture file
 \quote{``Don't have good ideas if you aren't willing to be responsible for them.'' ---Alan Perlis}                                 % optional, remove / comment the line if not wanted
-
-% to show numerical labels in the bibliography (default is to show no labels); only useful if you make citations in your resume
-%\makeatletter
-%\renewcommand*{\bibliographyitemlabel}{\@biblabel{\arabic{enumiv}}}
-%\makeatother
-%\renewcommand*{\bibliographyitemlabel}{[\arabic{enumiv}]}% CONSIDER REPLACING THE ABOVE BY THIS
 
 %----------------------------------------------------------------------------------
 %            content
 %----------------------------------------------------------------------------------
+\fancypagestyle{cvprint}[plain]{%
+  \fancyfoot[l]{\addressfont\strut\@firstname~\@lastname}%
+  \fancyfoot[r]{\pagenumberstyle{\strut Page~\thepage~of~\PreviousTotalPages}}}
+
 \begin{document}
 %-----       resume       ---------------------------------------------------------
 \makecvtitle
+\pagestyle{cvprint}
 
 \section{About Me}
-{
-I design privacy-enhancing technologies, interoperable standards, usable privacy and security controls, and AI-enabled trust systems for connected-device ecosystems, smart homes, and real-world infrastructure. My work combines software engineering, privacy engineering, human-computer interaction, requirements engineering, threat modeling, machine learning, data governance, Internet of Things (IoT) systems, and technical standards.
-
-\textbf{I help organizations develop usable, secure, privacy-preserving, and trustworthy software systems.}
+\cvitem{}{\RaggedRight
+I design privacy-enhancing technologies (PETs), interoperable standards, and AI systems for connected devices and digital infrastructure. My work combines software engineering, human-computer interaction, requirements engineering, and data governance. My AI work spans knowledge representation and reasoning, machine learning, and the development and application of language models.\newline
+\textbf{I help organizations build usable, secure software that respects people's privacy.}
 }
 
 \section{Education}
-\cventry{PhD}{Software Engineering}{Carnegie Mellon University}{Pittsburgh}{}{Software and Societal Systems Department (formerly Institute for Software Research), Committee: Norman Sadeh (Chair), Lorrie Faith Cranor, Alessandro Acquisti, Rebecca Weiss (External, Mozilla), Yaxing Yao (External, UMBC)
+\cventry{PhD, 2021}{Software Engineering}{Carnegie Mellon University}{Pittsburgh}{}{Software and Societal Systems Department (formerly Institute for Software Research), Committee: Norman Sadeh (Chair), Lorrie Faith Cranor, Alessandro Acquisti, Rebecca Weiss (External, Mozilla), Yaxing Yao (External, UMBC)
 \begin{itemize}%
 \item Research focused on usable privacy and security across browsers, mobile apps, and the Internet of Things, using mixed methods from HCI, behavioral economics, user-centered design, requirements engineering, machine learning, and empirical software engineering.
 \item Dissertation work assessed privacy and security controls for effectiveness, manageability, public policy implications, and alignment with people's mental models; it also showed how machine learning can reduce user burden while preserving preference accuracy.
@@ -144,9 +152,9 @@ I design privacy-enhancing technologies, interoperable standards, usable privacy
 
 %\myrule[line width = 1mm]{fast cap reversed}{fast cap reversed}
 
-\cventry{MSc}{Software Engineering}{Carnegie Mellon University}{Pittsburgh}{Software and Societal Systems Department}{}
+\cventry{MSc, 2019}{Software Engineering}{Carnegie Mellon University}{Pittsburgh}{Software and Societal Systems Department}{}
 
-\cventry{BEng}{Software Engineering, Honours with Distinction}{Ontario Tech University (formerly University of Ontario Institute of Technology)}{Oshawa}{}{}
+\cventry{BEng, 2014}{Software Engineering, Honours with Distinction}{Ontario Tech University (formerly University of Ontario Institute of Technology)}{Oshawa}{}{}
 
 \section{Professional Work Experience}
 
@@ -155,13 +163,13 @@ I design privacy-enhancing technologies, interoperable standards, usable privacy
 \begin{itemize}
     \item Report to CableLabs CISO Brian Scriber and translate privacy goals into architectures, protocol requirements, data taxonomies, AI-aware usability guidance, and engineering controls.
     \item Represent CableLabs in IETF Internet-Drafts and Connectivity Standards Alliance standards work across Matter, Zigbee, Aliro, and Data Privacy Working Group activity.
-    \item Chair the Connectivity Standards Alliance Marketing and Product Subgroup and Data Export Strategic Incubator Tiger Team; advise partners, executives, product strategy, public policy, and standards participants.
+    \item Chair the Connectivity Standards Alliance Marketing and Product Subgroup and Data Export Strategic Incubator Tiger Team. Advise industry partners and executives on product strategy, public policy, and standards.
 \end{itemize}}
 
 \cventry{2023--Present}{Founding Ambassador and Standards Committee Member}{Institute of Operational Privacy Design (IOPD)}{Volunteer}{}
 {Volunteer Founding Ambassador and Standards Committee Member developing privacy design standards that make privacy-by-design and privacy-by-default claims auditable and implementable.
 \begin{itemize}
-    \item Translate privacy principles, controls, evidence requirements, assurance criteria, and certification expectations into practical standards language.
+    \item Co-authored the Design Assurance Standard, turning privacy-by-design principles into auditable requirements for controls, evidence, and assurance.
 \end{itemize}}
 
 \cventry{2023--2024}{Applied Scientist II}{Amazon Lab126, Alexa Sensitive Content Intelligence}{Remote}{}
@@ -255,7 +263,7 @@ I design privacy-enhancing technologies, interoperable standards, usable privacy
 \end{itemize}}
 
 \section{Projects and Funded Research}
-\cventry{2025--Present}{Privacy Preference Declaration (PPD) for Home Networks}{CableLabs}{Remote}{Co-author: Brian Scriber}{Standards and privacy engineering project for user-defined privacy preferences in home networks, including IETF Internet-Drafts on protocol architecture, device accountability, signed receipts, and a machine-readable taxonomy for device data handling practices.}
+\cventry{2025--Present}{Privacy Preference Declaration (PPD) for Home Networks}{CableLabs}{Remote}{Co-author: Brian Scriber}{Develop a network-level mechanism for households to express privacy preferences to connected devices. Co-authored three IETF Internet-Drafts covering the architecture, protocol, and data-handling vocabulary. Presented the work to the IETF IoT Operations Working Group and announced a working reference implementation for reviewers.}
 
 \cventry{2025}{Defining Privacy Engineering as a Profession}{Carnegie Mellon University}{Pittsburgh}{}{Qualitative privacy engineering study identifying practitioner responsibilities, collaboration patterns, core competencies, hiring expectations, and professionalization challenges. Funded by: NSF CCF-2217771.}
 
@@ -306,32 +314,58 @@ I design privacy-enhancing technologies, interoperable standards, usable privacy
 \cventry{2009}{Trans-Canada Highway Rehabilitation Geoinformatics}{John Emery Geotechnical Engineering Ltd.}{Toronto}{Advisor: Alain Duclos}{Geoinformatics and civil engineering support project for large-scale asphalt rehabilitation planning across more than 300 km of the Trans-Canada Highway near Banff, including technical drawings, probe-hole data, pavement conditions, and remediation planning.}
 
 \renewcommand{\refname}{Refereed Publications}
-% Publications from a BibTeX file without multibib
-%  for numerical labels: \renewcommand{\bibliographyitemlabel}{\@biblabel{\arabic{enumiv}}}% CONSIDER MERGING WITH PREAMBLE PART
-%  to redefine the heading string ("Publications"): \renewcommand{\refname}{Articles}
 \nocite{*}
 \bibliographystyle{IEEEtran}
-\bibliography{publications.bib}                        % 'publications' is the name of a BibTeX file
+\bibliography{publications}
 
+\noindent\begin{minipage}{\linewidth}
+\nocitereports{*}
+\bibliographystylereports{IEEEtran}
+\bibliographyreports{reports}
+\end{minipage}\par
+
+\addvspace{2.5ex}
+\noindent\begin{minipage}{\linewidth}
 \section{Standards and Technical Drafts}
-\fullwidthdraft{Privacy Preference Declaration for Home Networks}{IETF Internet-Draft, work in progress}{Authored with CableLabs CISO Brian Scriber. Defines a framework for user-defined privacy preferences across home networks, including policy discovery, device accountability, and privacy governance for connected-device ecosystems.}
+\begin{cvreferences}
+\draftreference{\textbf{D.~Smullen} and B.~Scriber}
+  {Privacy Preference Declaration for Home Networks}
+  {Defines roles, trust boundaries, and policy lifecycle for expressing household privacy preferences across connected devices.}
+  {https://datatracker.ietf.org/doc/draft-dsmullen-ppd-architecture/}
 
-\fullwidthdraft{Privacy Preference Declaration Taxonomy}{IETF Internet-Draft, work in progress}{Authored with CableLabs CISO Brian Scriber. Defines a machine-readable taxonomy for describing device data handling practices, including data types, purposes, actions, sources, and destinations.}
+\draftreference{\textbf{D.~Smullen} and B.~Scriber}
+  {Privacy Preference Declaration Protocol Specification}
+  {Specifies how devices register, declare data practices, retrieve the applicable household policy, and acknowledge receipt.}
+  {https://datatracker.ietf.org/doc/draft-dsmullen-ppd-protocol/}
 
-\clearpage
-
-% Publications from a BibTeX file using the multibib package
-%\section{Publications}
-%\nocitebook{book1,book2}
-%\bibliographystylebook{plain}
-%\bibliographybook{publications}                   % 'publications' is the name of a BibTeX file
-%\nocitemisc{misc1,misc2,misc3}
-%\bibliographystylemisc{plain}
-%\bibliographymisc{publications}                   % 'publications' is the name of a BibTeX file
+\draftreference{\textbf{D.~Smullen} and B.~Scriber}
+  {Privacy Preference Declaration Taxonomy}
+  {Defines a shared vocabulary and comparison model for device data practices, including data types, purposes, actions, sources, and destinations.}
+  {https://datatracker.ietf.org/doc/draft-dsmullen-ppd-taxonomy/}
+\end{cvreferences}
+\end{minipage}\par
 
 \section{Talks, Posters, Workshops, and Recorded Sessions}
+\cventry{2026}{\href{https://iapp.org/resources/article/getting-your-organization-pets-ready}{Getting your organization PETs ready}}{IAPP PETs Webinar}{}{Featured Speaker}{}
+
+\cventry{2026}{\href{https://luma.com/mmvj4enk}{From One-Size-Fits-All Privacy to User-Held Preferences: PETs, Negotiation, and Governable Data Ecosystems}}{Privacy Engineering \& Technology Education Discussion (PETed)}{Online}{Guest Expert}{}
+
+\cventry{2026}{\href{https://datatracker.ietf.org/meeting/127/session/iotops}{Privacy Preference Declarations for Home Networks}}{IETF 127, IoT Operations Working Group}{San Francisco}{Standards Presentation}{
+Presented the architecture, protocol, and taxonomy updates and invited technical review of the drafts.}
+
+\cventry{2026}{\href{https://ieee-isope.org/program-2026/}{Can AI Do Your Privacy Job --- and Meet Human Privacy Expectations?}}{IEEE Symposium on Privacy Expectations (ISoPE 2026)}{New York City}{Panel Moderator}{}
+
+\cventry{2026}{\href{https://datatracker.ietf.org/doc/minutes-126-iotops-202607200700/}{Privacy Preference Declarations and Taxonomy for IoT}}{IETF 126, IoT Operations Working Group}{Vienna}{Standards Presentation}{}
+
 \cventry{2026}{PETs in Practice: From Privacy Policies to User-Held Preferences with CableLabs}{Duality Technologies PETs in Practice}{Online}{Recorded Series}{
 Privacy-enhancing technologies, user-held preferences, and privacy engineering deployment for connected-device ecosystems.}
+
+\cventry{2026}{\href{https://privacy.cs.cmu.edu/masters/seminar/abstracts/sp26_smullen_daniel.docx.pdf}{How Privacy Engineering Scales: From Professional Practice to Privacy Infrastructure}}{Carnegie Mellon University, Current Topics in Privacy Seminar}{Pittsburgh}{Invited Seminar}{
+Connected empirical research on privacy engineering practice with standards for expressing household privacy preferences.}
+
+\cventry{2025}{\href{https://iot.institute.ufl.edu/iot-conference-2025/}{Peeking into the Future of IoT: Security, Safety, and Smartness}}{Warren B. Nelms Annual IoT Conference, University of Florida}{Gainesville}{Panelist}{}
+
+\cventry{2025}{\href{https://datatracker.ietf.org/doc/agenda-124-iotops/}{Privacy Preference Declarations: Architecture and Protocol}}{IETF 124, IoT Operations Working Group}{Montreal}{Standards Presentation}{}
 
 \cventry{2025}{AI's Best Friend: The Role of PETs, Enabling Data Use \& Operationalizing Privacy}{IAPP Privacy. Security. Risk. 2025}{San Diego}{Panel}{
 Expert panel on Privacy Enhancing Technologies, privacy operations, responsible data use, and privacy engineering practice.}
@@ -392,8 +426,7 @@ Poster and oral presentation on policy programming for IoT and wireless sensor n
 
 \section{Professional Service}
 
-\cventry{2026-Present}{Program Committee Member}{IEEE Symposium on Privacy Expectations (SoPE)}{}{Conference}{
-Review submissions and contribute to program committee discussions on privacy expectations.}
+\cventry{2026}{\href{https://ieee-isope.org/committee-2026/}{Program Co-Chair}}{IEEE Symposium on Privacy Expectations (ISoPE 2026)}{New York City}{}{}
 
 \cventry{2020-Present}{External Program Committee Member}{Conference on Human Factors in Computing Systems (ACM SIGCHI)}{}{Conference}{
 Review and shepherd main proceedings and Late Breaking Works submissions.}
@@ -432,7 +465,11 @@ Reviewed doctoral applications and participated in final admissions decisions.}
 Organized conference website and coordinated program committee operations.}
 
 
+\noindent\begin{minipage}{\linewidth}
 \section{Awards}
+\cventry{2026}{Outstanding Contributor Award}{Connectivity Standards Alliance Data Privacy Working Group}{}{}{}
+\end{minipage}\par
+
 \cventry{2024}{Outstanding Contributor Award}{Connectivity Standards Alliance Data Privacy Working Group}{}{}{}
 
 \cventry{2017}{Distinguished Poster Award}{13th Symposium On Usable Privacy and Security (SOUPS 2017)}{San Jose}{}{}
@@ -441,6 +478,8 @@ Organized conference website and coordinated program committee operations.}
 
 \cventry{2015}{Ready-Set-Transfer Award}{23rd IEEE International Requirements Engineering Conference}{Ottawa}{\textit{"Eddy: A privacy requirements specification language"}}{
 First place in competitive industrial panel talks.}
+
+\cventry{2014}{\href{https://news.ontariotechu.ca/archives/2014/04/uoit-software-engineering-graduate-receives-prestigious-carnegie-mellon-scholarship.php}{Full Doctoral Scholarship in Software Engineering}}{Carnegie Mellon University}{Pittsburgh}{}{}
 
 \cventry{2014}{Faculty of Engineering and Applied Science Undergraduate Capstone Design Challenge Winner}{Ontario Tech University}{Oshawa}{\textit{"Incident Recognition and Intelligence System (IRIS)"}}{
 First place in capstone research competition evaluated by academic and industrial experts.}
@@ -460,16 +499,25 @@ First place in software requirements specification competition for AIDS medicati
 \cventry{2007}{DaVinci Engineering Design Challenge Winner}{University of Toronto}{Toronto}{}{
 First place in electrical engineering and fluid dynamics design challenge for remote-controlled aquatic vehicles.}
 
-\section{Languages and Technologies}
-\cventry{English}{Native Proficiency}{}{}{}{}
-\cventry{French}{Verbal, Written Proficiency}{}{}{}{}
-\cventry{German}{Verbal, Written Proficiency}{}{}{}{}
-\cventry{Python}{Preferred Language}{Django, Django REST Framework, scikit-learn, Cython, multiprocessing, multithreading, data analysis, machine learning, performance tuning}{}{}{}
-\cventry{Docker}{Preferred Technology}{Containerization, DevOps workflows, dependency management, reproducible research prototypes, and cross-platform deployment}{}{}{}
-\cventry{R}{Preferred Language}{Statistical analysis, regression modeling, data mining, exploratory analysis, and visualization}{}{}{}
-\cventry{JavaScript}{Secondary Preference}{Full-stack web applications, MongoDB, Express, Angular, Node, geospatial mapping, and Ionic hybrid mobile apps}{}{}{}
-\cventry{C++}{Secondary Preference}{High-performance computing, optimized image-processing kernels, computer vision, and performance-driven systems}{}{}{}
-\cventry{Java}{Secondary Preference}{Parsers, lexers, compilers, domain-specific languages, Eddy, OWL-DL, and Java-based research tools}{}{}{}
+\noindent\begin{minipage}{\linewidth}
+\section{Technical Skills}
+\cvitem{Privacy design}{Design reviews, privacy risk assessment, formal requirements, and compliance automation.}
+\cvitem{Data governance}{Data classification, purpose and retention rules, privacy attestation, and AI data-use policy.}
+\cvitem{PETs}{Privacy assistants, data minimization, and assessment of differential privacy, federated learning, and secure computation.}
+\cvitem{Standards}{Protocol design, interoperable data models, and specification authoring for connected devices.}
+\cvitem{AI foundations}{Semantic Web, ontology engineering, knowledge representation, and logic-based reasoning.}
+\cvitem{Machine learning}{Small language model development, NLP, interpretable classification, preference modeling, and evaluation.}
+\cvitem{LLM applications}{Generative AI workflows, prompt engineering, and structured extraction for trust and safety analysis.}
+\cvitem{User research}{Interviews, surveys, thematic analysis, field experiments, and usability evaluation.}
+\cvitem{Software systems}{APIs, reproducible deployment, parallel processing, and performance optimization.}
+\addvspace{0.5em}
+\cvitem{Selected tools}{Python, R, scikit-learn (modeling). Java, OWL-DL (policy analysis). JavaScript, Node.js (web apps). C/C++, OpenMP, MPI (parallel computing). Docker (deployment).}
+\end{minipage}\par
+
+\section{Spoken Languages}
+\cvitem{English}{Native proficiency}
+\cvitem{French}{Spoken and written proficiency}
+\cvitem{German}{Spoken and written proficiency}
 
 \section{Professional Memberships}
 \cventry{Since 2024}{Connectivity Standards Alliance}{Contributing Member}{}{}{Data Privacy Working Group; Matter, Zigbee, and Aliro Working Groups; Data Export Strategic Incubator Tiger Team Chair; Marketing and Product Subgroup Chair; Certification and Technical Subgroups.}
@@ -491,8 +539,6 @@ First place in electrical engineering and fluid dynamics design challenge for re
 \cventry{Since 2011}{International Red Cross}{Class C Emergency First Aid, CPR and Defibrillator Certification}{}{}{}
 
 %\cventry{Since 2009}{Burlington Rifle and Revolver Club}{Officer and Safety Instructor}{}{}{}
-
-\clearpage
 
 %\clearpage\end{CJK*}                              % if you are typesetting your resume in Chinese using CJK; the \clearpage is required for fancyhdr to work correctly with CJK, though it kills the page numbering by making \lastpage undefined
 \end{document}
