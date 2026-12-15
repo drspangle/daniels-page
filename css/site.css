@@ -574,6 +574,46 @@ main:not(.homepage) {
   border-block-start: 1px solid var(--rule);
 }
 
+.about-background-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 0.57fr);
+  align-items: start;
+  gap: clamp(1.25rem, 3.5vw, 3rem);
+}
+
+.about-privacy-statement {
+  margin: 0;
+  border: 1px solid var(--rule);
+  border-radius: 0.35rem;
+  background: var(--panel);
+}
+
+.about-privacy-artwork {
+  aspect-ratio: 7 / 5;
+  overflow: hidden;
+  border-radius: 0.3rem 0.3rem 0 0;
+}
+
+.about-privacy-artwork img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.75);
+  transform-origin: center 86%;
+}
+
+.about-privacy-statement figcaption {
+  padding: 0.8rem 0.95rem 0.9rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.about-privacy-statement figcaption p:last-child {
+  margin-block-end: 0;
+  color: var(--quiet);
+  font-size: 0.82rem;
+}
+
 .about-projects {
   margin-block-start: 1.2rem;
 }
@@ -852,6 +892,7 @@ summary:hover {
 @media (max-width: 47rem) {
   .about-intro,
   .about-questions,
+  .about-background-grid,
   .about-projects,
   .home-work-layout,
   .publications-intro {
@@ -865,6 +906,10 @@ summary:hover {
 
   .about-intro-image {
     max-height: 17rem;
+  }
+
+  .about-privacy-statement {
+    max-width: 28rem;
   }
 }
 
@@ -1012,12 +1057,18 @@ summary:hover {
     break-inside: avoid;
   }
 
-  .about-intro, .about-questions, .publications-intro {
+  .about-intro, .about-questions, .about-background-grid, .publications-intro {
     display: block;
   }
 
   .about-intro-image, .about-projects {
     display: none;
+  }
+
+  .about-privacy-statement {
+    max-width: 28rem;
+    margin-block-start: 1rem;
+    break-inside: avoid;
   }
 
   .about-question {
