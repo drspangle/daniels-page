@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#141a21">
   <title>About | Daniel Smullen</title>
-  <meta name="description" content="Biography and recognition for Daniel Smullen, privacy researcher and software engineer.">
+  <meta name="description" content="Daniel Smullen’s background and approach to software engineering, privacy research, AI, and standards.">
   <link rel="canonical" href="https://www.daniel-smullen.com/about.html">
   <meta property="og:title" content="About | Daniel Smullen">
-  <meta property="og:description" content="Biography and recognition for Daniel Smullen, privacy researcher and software engineer.">
+  <meta property="og:description" content="Daniel Smullen’s background and approach to software engineering, privacy research, AI, and standards.">
   <meta property="og:url" content="https://www.daniel-smullen.com/about.html">
   <link rel="icon" type="image/png" sizes="128x128" href="resources/monogram.png?v=gear">
-  <link rel="stylesheet" href="css/site.css?v=cylab-artwork-crop">
+  <link rel="stylesheet" href="css/site.css?v=about-combined">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,48 +34,19 @@
     </div>
   </header>
   <main id="main" tabindex="-1" class="shell">
-    <header class="about-intro">
-      <div>
-        <h1>About</h1>
-        <p class="lead">A privacy setting can look clear on screen and still fail to give someone the control they expect. I study where that gap comes from, build systems that address it, and work with teams to test whether the changes are doing what they should.</p>
-      </div>
-      <img class="about-intro-image" src="img/about-privacy-workbench.jpg" width="1200" height="800" alt="A home router and sensor next to a hand-drawn network diagram">
+    <header class="page-heading">
+      <h1>About</h1>
+      <p class="lead reading-width">I’m Daniel Smullen, a software engineer and researcher working across privacy, AI, and connected systems. I’ve built software for radar imaging and conversational AI, studied how people make privacy choices, and helped write standards for how connected devices handle data. Across that work, I’ve focused on turning what people expect from technology into requirements engineers can implement and test.</p>
     </header>
-    <nav class="jump-nav about-jump-nav" aria-label="Questions about my approach">
+    <nav class="jump-nav" aria-label="On this page">
       <ul class="inline-links">
-        <li><a href="#understand-and-control">Understand and control</a></li>
-        <li><a href="#system-behavior">Define system behavior</a></li>
-        <li><a href="#implement-and-verify">Implement and verify</a></li>
+        <li><a href="#background">How I got here</a></li>
+        <li><a href="#how-i-work">How I work</a></li>
+        <li><a href="#recognition">Recognition</a></li>
       </ul>
     </nav>
-    <div class="about-questions">
-      <section id="understand-and-control" class="about-question" aria-labelledby="understand-heading" tabindex="-1">
-        <h2 id="understand-heading">What do people need to understand or control?</h2>
-        <p>I compare what people think a system does with the choices its controls actually offer. I’ve studied which browser practices people find intrusive and how to learn their mobile privacy preferences without asking them to configure every setting.</p>
-        <ul class="inline-links">
-          <li><a href="publications.html#pub-browser-controls">Browser controls</a></li>
-          <li><a href="publications.html#pub-mobile-app-preferences">Mobile app preferences</a></li>
-        </ul>
-      </section>
-      <section id="system-behavior" class="about-question" aria-labelledby="system-heading" tabindex="-1">
-        <h2 id="system-heading">What does the system need to know or do?</h2>
-        <p>I specify what information a system needs, which decisions it makes, and how to test them. I’ve used a formal language to check privacy obligations for conflicts and language models to pull structured information from conversational feedback.</p>
-        <ul class="inline-links">
-          <li><a href="projects.html#project-eddy">Eddy specifications</a></li>
-          <li><a href="projects.html#project-alexa-plus-feedback">Alexa+ feedback</a></li>
-        </ul>
-      </section>
-      <section id="implement-and-verify" class="about-question" aria-labelledby="verify-heading" tabindex="-1">
-        <h2 id="verify-heading">How can teams put it into practice and verify it?</h2>
-        <p>I work with teams to define shared interfaces and what evidence an implementation can produce. A device’s acknowledgment can record which household policy it received. A design standard can specify the evidence that supports a privacy-by-design claim.</p>
-        <ul class="inline-links">
-          <li><a href="projects.html#project-ppd">Privacy Preference Declarations</a></li>
-          <li><a href="publications.html#standard-iopd-assurance">Design Assurance Standard</a></li>
-        </ul>
-      </section>
-    </div>
-    <section id="background" class="content-section about-background" aria-labelledby="background-heading">
-      <div class="about-background-grid">
+    <section id="background" class="content-section" aria-labelledby="background-heading">
+      <div class="about-section-grid">
         <div class="reading-width">
           <h2 id="background-heading">How I got here</h2>
           <p>I came to privacy through software and systems engineering. I built tools for sensor networks at Ontario Tech and radar image processing software at NASA’s Jet Propulsion Laboratory. I completed Carnegie Mellon’s Ph.D. program in software engineering and conducted my <a href="publications.html#pub-dissertation">doctoral research</a> as part of CyLab.</p>
@@ -83,7 +54,7 @@
         </div>
         <figure id="privacy-is-not-dead" class="about-privacy-statement">
           <div class="about-privacy-artwork">
-            <img src="img/privacy-is-not-dead-cmu.jpg" width="1400" height="700" loading="lazy" decoding="async" alt="Privacy Is Not Dead">
+            <img src="img/privacy-is-not-dead-cmu.jpg" width="1400" height="700" alt="Privacy Is Not Dead">
           </div>
           <figcaption>
             <p>My Ph.D. research at CyLab focused on usable privacy. I studied what people wanted to control in browsers, mobile apps, and connected spaces, and how to design controls that let them act on those preferences.</p>
@@ -123,6 +94,41 @@
           </a>
         </li>
       </ul>
+    </section>
+    <section id="how-i-work" class="content-section about-approach" aria-labelledby="approach-heading" tabindex="-1">
+      <header class="about-section-grid approach-intro">
+        <div class="reading-width">
+          <h2 id="approach-heading">How I work</h2>
+          <p>My research at CyLab started with what people expected from privacy controls. Working on products and standards pushed me to carry those expectations into the design and decide what evidence would show that the system was working as intended.</p>
+        </div>
+        <img class="approach-intro-image" src="img/about-privacy-workbench.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="A home router and sensor next to a hand-drawn network diagram">
+      </header>
+      <div class="approach-questions">
+        <section id="understand-and-control" class="approach-question" aria-labelledby="understand-heading" tabindex="-1">
+          <h3 id="understand-heading">What do people need to understand or control?</h3>
+          <p>I compare what people think a system does with the choices its controls actually offer. I’ve studied which browser practices people find intrusive and how to learn their mobile privacy preferences without asking them to configure every setting.</p>
+          <ul class="inline-links">
+            <li><a href="publications.html#pub-browser-controls">Browser controls</a></li>
+            <li><a href="publications.html#pub-mobile-app-preferences">Mobile app preferences</a></li>
+          </ul>
+        </section>
+        <section id="system-behavior" class="approach-question" aria-labelledby="system-heading" tabindex="-1">
+          <h3 id="system-heading">What does the system need to know or do?</h3>
+          <p>I specify what information a system needs, which decisions it makes, and how to test them. I’ve used a formal language to check privacy obligations for conflicts and language models to pull structured information from conversational feedback.</p>
+          <ul class="inline-links">
+            <li><a href="projects.html#project-eddy">Eddy specifications</a></li>
+            <li><a href="projects.html#project-alexa-plus-feedback">Alexa+ feedback</a></li>
+          </ul>
+        </section>
+        <section id="implement-and-verify" class="approach-question" aria-labelledby="verify-heading" tabindex="-1">
+          <h3 id="verify-heading">How can teams put it into practice and verify it?</h3>
+          <p>I work with teams to define shared interfaces and what evidence an implementation can produce. A device’s acknowledgment can record which household policy it received. A design standard can specify the evidence that supports a privacy-by-design claim.</p>
+          <ul class="inline-links">
+            <li><a href="projects.html#project-ppd">Privacy Preference Declarations</a></li>
+            <li><a href="publications.html#standard-iopd-assurance">Design Assurance Standard</a></li>
+          </ul>
+        </section>
+      </div>
     </section>
     <section class="work-navigation related-navigation" aria-labelledby="continue-heading">
       <h2 id="continue-heading">See how this work has developed</h2>

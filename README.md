@@ -7,10 +7,10 @@ The site is intentionally simple: hand-maintained HTML, CSS, JavaScript, images,
 ## Repository Layout
 
 - `index.html` - homepage.
-- `about.html`, `projects.html`, `publications.html`, and `experience.html` - biography, archive, and career pages.
+- `about.html`, `projects.html`, `publications.html`, and `experience.html` - biography, approach, archive, and career pages.
 - `404.html` - custom not-found page.
 - `css/site.css` - shared styling.
-- `js/legacy-links.js` - redirects existing homepage section and entry links to the corresponding page.
+- `js/legacy-links.js` - redirects legacy homepage links and the former `how-i-work.html` route.
 - `img/` - profile, logo, organization, and project images.
 - `resources/` - downloadable PDFs, slide decks, posters, and other static files.
 - `cv/` - LaTeX source and BibTeX data used to generate the public CV PDF.
